@@ -7,8 +7,7 @@ Fill a pot with (finely chopping all):
 - 230g white mushrooms
 - 100g shittake mushrooms
 - half a white onion
-- 6 cloves of garlic
-- half a thumb of ginger
+- 2 cloves of garlic
 
 Put a small amount of oil (aesthetic). The contents of the pot has enough water
 to prevent burning. Cook on medium heat.

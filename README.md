@@ -21,3 +21,6 @@ permalink: /
 - [Mushroom Soup](./mushroom_soup.md)
 - [Pea Soup](./pea_soup.md)
 - [Portobello Mushrooms](./portobello_mushrooms.md)
+- [Salmon](./salmon.md)
+- [Chestnuts](./chestnuts.md)
+- [Sweet Potato Fries](./sweet_potato_fries.md)

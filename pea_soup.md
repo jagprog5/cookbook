@@ -19,3 +19,6 @@ Spice with:
 - oregano
 - thyme
 - black pepper
+
+Optionally add in a small amount of chopped (not blended) carrot and peas (also
+not blended).
