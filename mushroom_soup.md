@@ -9,8 +9,7 @@ Fill a pot with (finely chopping all):
 - half a white onion
 - 2 cloves of garlic
 
-Put a small amount of oil (aesthetic). The contents of the pot has enough water
-to prevent burning. Cook on medium heat.
+Add olive oil so it doesn't burn. Cook on medium heat.
 
 Then add:
 
