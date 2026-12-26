@@ -3,6 +3,8 @@ title: John's Cookbook
 permalink: /
 ---
 
+Food that makes me happy.
+
 - [Root Sourdough](./root_sourdough.md)
 - [Sourdough](./sourdough.md)
 - [Turkey Meat Balls](./turkey_meat_balls.md)
@@ -10,7 +12,6 @@ permalink: /
 - [Chicken Broth](./chicken_broth.md)
 - [Loaded Potato](./loaded_potato.md)
 - [Baba's Soup](./baba_soup.md)
-- [French Toast](./french_toast.md)
 - [Baked Eggs](./baked_eggs.md)
 - [Cream Of Chicken Soup](./cream_of_chicken_soup.md)
 - [Veggie Wrap](./veggie_wrap.md)
@@ -24,3 +25,4 @@ permalink: /
 - [Salmon](./salmon.md)
 - [Chestnuts](./chestnuts.md)
 - [Sweet Potato Fries](./sweet_potato_fries.md)
+- [Correct Pasta](./correct_pasta.md) 
